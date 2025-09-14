@@ -1,0 +1,40 @@
+﻿@{
+    ViewData["Title"] = "Admin Dashboard";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4 text-center fw-bold text-info">Welcome to Admin Dashboard!</h2>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card text-center shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title"><i class="bi bi-box-seam me-2"></i>Products</h5>
+                    <p class="card-text">Manage your store products.</p>
+                    <a asp-controller="Products" asp-action="Index" class="btn btn-primary">Go</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card text-center shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title"><i class="bi bi-tags me-2"></i>Categories</h5>
+                    <p class="card-text">Organize your product categories.</p>
+                    <a asp-controller="Categories" asp-action="Index" class="btn btn-success">Go</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card text-center shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title"><i class="bi bi-people me-2"></i>Users</h5>
+                    <p class="card-text">View and manage registered users.</p>
+                    <a asp-controller="User" asp-action="Index" class="btn btn-danger">Go</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
